@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fontes | Recursos Geológicos de Rochas</title>
+  <style>
+    :root {
+      --bg: #f7f2eb;
+      --bg-2: #efe6db;
+      --card: rgba(255,255,255,0.76);
+      --text: #33261d;
+      --muted: #6b5848;
+      --accent: #8b5e3c;
+      --border: rgba(139,94,60,0.16);
+      --shadow: 0 16px 40px rgba(46, 28, 12, 0.12);
+      --radius: 24px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: linear-gradient(180deg, var(--bg), #fdfbf8 40%, var(--bg-2));
+      color: var(--text);
+    }
+    body.dark {
+      --bg: #171310;
+      --bg-2: #201b17;
+      --card: rgba(33, 27, 23, 0.76);
+      --text: #f4ece4;
+      --muted: #d1bda9;
+      --accent: #d1a271;
+      --border: rgba(230,201,170,0.16);
+      --shadow: 0 16px 40px rgba(0,0,0,0.34);
+      background: linear-gradient(180deg, var(--bg), var(--bg-2));
+    }
+    .container { width: min(980px, calc(100% - 32px)); margin: 0 auto; }
+    .topbar {
+      position: sticky; top: 0; z-index: 40;
+      backdrop-filter: blur(14px);
+      background: color-mix(in srgb, var(--bg) 84%, transparent);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display:flex; align-items:center; justify-content:space-between; gap:12px;
+      padding:14px 0; flex-wrap:wrap;
+    }
+    .nav a, .nav button {
+      text-decoration:none; border:1px solid var(--border); background:var(--card);
+      color:var(--text); padding:10px 14px; border-radius:999px; cursor:pointer;
+      font-weight:600; box-shadow: var(--shadow);
+    }
+    .head { padding: 42px 0 18px; }
+    h1 { margin: 0 0 10px; font-size: clamp(2rem, 4vw, 3.4rem); letter-spacing: -0.05em; }
+    p { line-height: 1.8; color: var(--muted); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 24px;
+      margin: 18px 0;
+    }
+    .card h2, .card h3 { margin-top:0; }
+    .sources {
+      display:grid; gap: 14px;
+    }
+    .source {
+      padding: 16px 18px; border-radius: 18px;
+      background: color-mix(in srgb, var(--card) 92%, white);
+      border: 1px solid var(--border);
+    }
+    .source strong { display:block; margin-bottom: 4px; }
+    a { color: var(--accent); word-break: break-word; }
+    ul { line-height: 1.8; color: var(--muted); }
+    .small { font-size: .92rem; }
+    .footer { padding: 20px 0 40px; color: var(--muted); }
+    .footer-inner {
+      display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap;
+      border-top:1px solid var(--border); padding-top:18px;
+    }
+    @media (max-width:640px){ .nav { flex-direction:column; align-items:start; } }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container nav">
+      <a href="index.html">← Voltar ao site</a>
+      <button id="themeBtn" type="button">Modo escuro</button>
+    </div>
+  </div>
+
+  <main class="container">
+    <section class="head">
+      <h1>Fontes e créditos</h1>
+      <p>Inclui as fontes usadas no conteúdo e as páginas de onde foram retiradas as imagens.</p>
+    </section>
+
+    <div class="card">
+      <h2>Fontes de conteúdo</h2>
+      <div class="sources">
+        <div class="source">
+          <strong>U.S. Geological Survey (USGS)</strong>
+          <a href="https://www.usgs.gov/publications/dimension-stone" target="_blank" rel="noopener">Dimension stone</a>
+          <div class="small">Definição e usos de pedra de dimensão em arquitetura e engenharia.</div>
+        </div>
+        <div class="source">
+          <strong>U.S. Geological Survey (USGS)</strong>
+          <a href="https://www.usgs.gov/centers/national-minerals-information-center/dimension-stone-statistics-and-information" target="_blank" rel="noopener">Dimension Stone Statistics and Information</a>
+          <div class="small">Panorama estatístico e informativo sobre a oferta e procura mundial.</div>
+        </div>
+        <div class="source">
+          <strong>Direção-Geral de Energia e Geologia (DGEG)</strong>
+          <a href="https://www.dgeg.gov.pt/" target="_blank" rel="noopener">Portal institucional</a>
+          <div class="small">Informação sobre políticas públicas ligadas à energia e aos recursos geológicos.</div>
+        </div>
+        <div class="source">
+          <strong>LNEG</strong>
+          <a href="https://geoportal.lneg.pt/pt/bds/rop/" target="_blank" rel="noopener">Portal de Rochas Ornamentais Portuguesas</a>
+          <div class="small">Fichas técnicas, locais de exploração georreferenciados e caracterização de pedras naturais portuguesas.</div>
+        </div>
+        <div class="source">
+          <strong>LNEG</strong>
+          <a href="https://geoportal.lneg.pt/en/databases/rop/" target="_blank" rel="noopener">Portuguese Natural Stones Portal</a>
+          <div class="small">Base de dados e informação sobre rochas ornamentais portuguesas.</div>
+        </div>
+        <div class="source">
+          <strong>LNEG</strong>
+          <a href="https://geoportal.lneg.pt/en/databases/geosites/" target="_blank" rel="noopener">National Inventory of Geological Heritage</a>
+          <div class="small">Base de dados de geossítios em Portugal com interesse científico e educativo.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Créditos das imagens</h2>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/Special:FilePath/Granite%20sample.JPG" target="_blank" rel="noopener">Granite sample.JPG</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/Special:FilePath/Limestone%20rocks.jpg" target="_blank" rel="noopener">Limestone rocks.jpg</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/Special:FilePath/Stone%20marble%20rock.jpg" target="_blank" rel="noopener">Stone marble rock.jpg</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/Special:FilePath/Idanha-a-Velha%20April%202015-9.jpg" target="_blank" rel="noopener">Idanha-a-Velha April 2015-9.jpg</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/Special:FilePath/Pedreira%20de%20Granito%20de%20Alpalh%C3%A3o%20%3D%20SPI%20-%20panoramio.jpg" target="_blank" rel="noopener">Pedreira de Granito de Alpalhão = SPI - panoramio.jpg</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/Special:FilePath/Evora%20-%20Marble%20quarry.jpg" target="_blank" rel="noopener">Evora - Marble quarry.jpg</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/Special:FilePath/Marble%20Estremoz%20Rosa%20-%20pt.jpg" target="_blank" rel="noopener">Marble Estremoz Rosa - pt.jpg</a></li>
+      </ul>
+      <p class="small">
+        As imagens estão hospedadas em páginas públicas do Wikimedia Commons. A utilização deve respeitar a licença indicada
+        em cada ficheiro.
+      </p>
+    </div>
+
+    <div class="footer">
+      <div class="footer-inner">
+        <div>Trabalho de Geologia · 11.º ano</div>
+        <div>Autores: Lucas Teixeira e Lucia Queiroz</div>
+        <div><a href="index.html">Voltar ao site principal</a></div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const themeBtn = document.getElementById('themeBtn');
+    const body = document.body;
+    const savedTheme = localStorage.getItem('theme');
+    if (savedTheme === 'dark') body.classList.add('dark');
+    function syncThemeButton() {
+      themeBtn.textContent = body.classList.contains('dark') ? 'Modo claro' : 'Modo escuro';
+    }
+    syncThemeButton();
+    themeBtn.addEventListener('click', () => {
+      body.classList.toggle('dark');
+      localStorage.setItem('theme', body.classList.contains('dark') ? 'dark' : 'light');
+      syncThemeButton();
+    });
+  </script>
+</body>
+</html>
